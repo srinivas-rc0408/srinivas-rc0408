@@ -150,7 +150,7 @@ def hero():
              f'<text x="{gx}" y="{ly+100}" font-size="13" class="f3">github.com/srinivas-rc0408</text></g>')
 
     RX, KW = 400, 10 * CW
-    who = [("Role", "AI engineer intern, IIT Ropar (remote)"),
+    who = [("Previously", "AI engineer intern, IIT Ropar (Aug - Nov 2026)"),
            ("Project", "Ajrasakha, multilingual farm assistant"),
            ("Building", "AEGIS, air-gapped AI workbench (SIH '26)"),
            ("Agent", "Codebase migration agent, REVA CAIML"),
@@ -244,7 +244,7 @@ def hero():
 .rg{{animation:ring 2.2s cubic-bezier(.2,.6,.3,1) infinite}}
 @media (prefers-reduced-motion:reduce){{.cur1,.ptr{{display:none}}}}
 """
-    alt = ("Terminal running fastfetch. S10 drawn in contribution squares. Srinivas R C, AI engineer intern at IIT Ropar (remote) "
+    alt = ("Terminal running fastfetch. S10 drawn in contribution squares. Srinivas R C. Previously AI engineer intern at IIT Ropar (Aug - Nov 2026), "
            "working on Ajrasakha. Building AEGIS for SIH 2026 and a codebase migration agent at REVA CAIML. "
            "B.Tech AI and ML, REVA University 2027. Open to 2027 AI/ML roles. Click to open the portfolio at srinivas-rc.is-a.dev.")
     write("hero.svg", svg(Wd, H, "srinivas@s10 fastfetch", alt, css, "".join(b)))
@@ -543,14 +543,18 @@ def footer():
 
 # =================================================================== CONTENT
 CARDS = {
-    "card-ajrasakha.svg": dict(stat="interning / IIT Ropar, remote", live=True, title="Ajrasakha",
+    "card-ajrasakha.svg": dict(stat="previously / IIT Ropar, Aug - Nov 2026", live=False, title="Ajrasakha",
         desc=["A multilingual assistant for farmers. They ask in their own",
               "language, by text or voice, and get reliable answers fast.",
               "Expert-verified answers come first. An LLM answers only when",
               "no verified answer exists, because bad advice can cost a crop."],
         tags=["React", "TypeScript", "Express", "MongoDB Atlas", "Vector search", "Sarvam AI", "Ollama"],
         art=art_ajrasakha, W=960, maxc=64,
-        alt="Ajrasakha, AI engineer internship at IIT Ropar (remote): a multilingual assistant for farmers. Questions by text or voice in their own language. Expert-verified golden dataset first, then package-of-practices guidelines, then a general LLM only as a fallback. React, TypeScript, Express, MongoDB Atlas vector search, Sarvam AI, Ollama."),
+        alt="Ajrasakha, AI engineer internship at IIT Ropar (Aug - Nov 2026, finished): a multilingual assistant for farmers. Questions by text or voice in their own language. Expert-verified golden dataset first, then package-of-practices guidelines, then a general LLM only as a fallback. React, TypeScript, Express, MongoDB Atlas vector search, Sarvam AI, Ollama."),
+    "card-combllm.svg": dict(stat="measured / case study", live=True, title="comb-llm",
+        desc=["Fine-tuned Phi-4-mini for JSON", "actions, then tested it. A schema", "took the base 26/41 to 36/41;", "the fine-tune added one more."],
+        tags=["QLoRA", "Unsloth", "Phi-4-mini", "Ollama"], art=art_aegis,
+        alt="comb-llm: fine-tuned Phi-4-mini to turn plain commands into JSON actions, then tested it against the base model. A JSON schema took the base model from 26 of 41 to 36 of 41; the fine-tune added one more. Opens the case study."),
     "card-aegis.svg": dict(stat="building / SIH 2026", live=True, title="AEGIS",
         desc=["Air-gapped agentic AI workbench", "for Mangalore Refinery. Runs a", "7B model on a 4 GB laptop GPU."],
         tags=["LangGraph", "Ollama", "FAISS", "Docker"], art=art_aegis,
@@ -584,6 +588,7 @@ BUTTONS = [("btn-portfolio.svg", "portfolio", "srinivas-rc.is-a.dev", "globe", "
            ("btn-steam.svg", "steam", "off the clock", "pad", "https://steamcommunity.com/profiles/76561199545795989/")]
 LINKS = {"card-aegis.svg": "https://github.com/srinivas-rc0408/aegis",
          "card-migration.svg": "https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent",
+        "card-combllm.svg": "https://srinivas-rc.is-a.dev/projects/comb-llm",
          "card-aquasentinel.svg": "https://aqua-wheat.vercel.app",
          "card-archagent.svg": "https://github.com/srinivas-rc0408/archagent",
          "card-mlops.svg": "https://github.com/srinivas-rc0408/health-risk-mlops"}
@@ -628,11 +633,14 @@ def readme(alts):
 
 {H("now", hd["now"])}
 
-{card("card-ajrasakha.svg", FW)}
-
 <p>
   {card("card-aegis.svg")}
   {card("card-migration.svg")}
+</p>
+
+<p>
+  {card("card-combllm.svg")}
+  {card("card-ajrasakha.svg")}
 </p>
 
 {H("shipped", hd["shipped"])}
