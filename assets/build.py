@@ -423,10 +423,10 @@ def art_ajrasakha():
 
 # =================================================================== EXPERIENCE
 EXPERIENCE = [
-    dict(role="AI Engineer Intern", org="IIT Ropar", when="now", where="remote", live=True,
-         line="Ajrasakha: a multilingual farm assistant. Expert-verified answers first, local LLMs as fallback.",
-         tags=["RAG", "MongoDB vector search", "Sarvam AI", "Ollama"]),
-    dict(role="Intern", org="REVA Center for AI & ML", when="now", where="Bengaluru", live=True,
+    dict(role="AI Engineer Intern", org="IIT Ropar", when="Aug - Nov 2026", where="remote", live=False,
+         line="Ajrasakha, a multilingual farm assistant. Documented two frontend issues there.",
+         tags=["React", "TypeScript", "TanStack Query", "Framer Motion"]),
+    dict(role="Major project (team)", org="REVA Center for AI & ML", when="2026", where="Bengaluru", live=True,
          line="Building an LLM agent that migrates whole codebases across breaking version changes.",
          tags=["LLM agents", "AST", "Docker"]),
     dict(role="Team Alpha", org="Smart India Hackathon 2026", when="2026", where="PS SIH26117", live=False,
@@ -564,13 +564,13 @@ CARDS = {
         tags=["React 19", "TypeScript", "Express", "Postgres"], art=art_sonar,
         alt="AquaSentinel: mission control for an underwater inspection robot with telemetry, route planning and AI defect detection. Opens the live demo."),
     "card-archagent.svg": dict(stat="shipped", live=False, title="ArchAgent",
-        desc=["A plain-language brief becomes 3D", "renders and an itemised INR cost", "estimate in under 60 seconds."],
+        desc=["A plain-language brief becomes 3D", "renders and an itemised INR cost", "estimate in rupees."],
         tags=["React", "TypeScript", "Gemini API"], art=art_arch,
-        alt="ArchAgent: a plain-language building brief becomes 3D renders and an itemised INR cost estimate in under 60 seconds. React, TypeScript, Gemini."),
+        alt="ArchAgent: a plain-language building brief becomes 3D renders and an itemised INR cost estimate in rupees. React, TypeScript, Gemini."),
     "card-mlops.svg": dict(stat="shipped", live=False, title="health-risk-mlops",
-        desc=["A risk model taken to production", "shape: served, containerised,", "tracked, tested on every push."],
-        tags=["FastAPI", "Docker", "MLflow", "Actions"], art=art_mlops,
-        alt="health-risk-mlops: a health-risk model served by FastAPI, containerised with Docker, tracked in MLflow, tested by GitHub Actions."),
+        desc=["Coursework: five models trained", "on synthetic data, served by", "FastAPI with MLflow logging."],
+        tags=["FastAPI", "MLflow", "Python"], art=art_mlops,
+        alt="health-risk-mlops: coursework. Five models trained on synthetic data, served by FastAPI with MLflow logging."),
     "card-debugext.svg": dict(stat="shipped", live=False, title="Debug.ext",
         desc=["Chrome extension that catches", "runtime errors, ranks them P0-P3,", "and drafts the fix."],
         tags=["Chrome MV3", "FastAPI", "Streamlit"], art=art_debug,
@@ -583,7 +583,7 @@ BUTTONS = [("btn-portfolio.svg", "portfolio", "srinivas-rc.is-a.dev", "globe", "
            ("btn-email.svg", "email", "srinivasrc0408@gmail.com", "mail", "mailto:srinivasrc0408@gmail.com"),
            ("btn-steam.svg", "steam", "off the clock", "pad", "https://steamcommunity.com/profiles/76561199545795989/")]
 LINKS = {"card-aegis.svg": "https://github.com/srinivas-rc0408/aegis",
-         "card-migration.svg": "https://github.com/srinivas-rc0408/codebase-migration-agent",
+         "card-migration.svg": "https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent",
          "card-aquasentinel.svg": "https://aqua-wheat.vercel.app",
          "card-archagent.svg": "https://github.com/srinivas-rc0408/archagent",
          "card-mlops.svg": "https://github.com/srinivas-rc0408/health-risk-mlops"}

@@ -4,7 +4,7 @@
 
 <img src="./assets/h-experience.svg?v=f11bde8b" width="98.5%" alt="~/experience: where I work" />
 
-<img src="./assets/experience.svg?v=1ecdc68f" width="98.5%" alt="Experience. AI Engineer Intern, IIT Ropar (now, remote): Ajrasakha: a multilingual farm assistant. Expert-verified answers first, local LLMs as fallback. Intern, REVA Center for AI &amp; ML (now, Bengaluru): Building an LLM agent that migrates whole codebases across breaking version changes. Team Alpha, Smart India Hackathon 2026 (2026, PS SIH26117): AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU. Head of Media, Yantra IoT Club, REVA (core member, Bengaluru): Runs media for the university's IoT club." />
+<img src="./assets/experience.svg?v=fa865678" width="98.5%" alt="Experience. AI Engineer Intern, IIT Ropar (Aug - Nov 2026, remote): Ajrasakha, a multilingual farm assistant. Documented two frontend issues there. Major project (team), REVA Center for AI &amp; ML (2026, Bengaluru): Building an LLM agent that migrates whole codebases across breaking version changes. Team Alpha, Smart India Hackathon 2026 (2026, PS SIH26117): AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU. Head of Media, Yantra IoT Club, REVA (core member, Bengaluru): Runs media for the university's IoT club." />
 
 <img src="./assets/h-now.svg?v=7b6b4410" width="98.5%" alt="~/now: in progress" />
 
@@ -12,15 +12,15 @@
 
 <p>
   <a href="https://github.com/srinivas-rc0408/aegis"><img src="./assets/card-aegis.svg?v=c76b189b" width="49%" alt="AEGIS: air-gapped agentic AI workbench for Mangalore Refinery, Smart India Hackathon 2026. Runs a 7B model on a 4 GB laptop GPU. LangGraph, Ollama, FAISS, Docker." /></a>
-  <a href="https://github.com/srinivas-rc0408/codebase-migration-agent"><img src="./assets/card-migration.svg?v=28bc08d7" width="49%" alt="Codebase migration agent: an LLM agent that upgrades whole codebases across breaking version changes and tests its own edits. Python, AST, Docker." /></a>
+  <a href="https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent"><img src="./assets/card-migration.svg?v=28bc08d7" width="49%" alt="Codebase migration agent: an LLM agent that upgrades whole codebases across breaking version changes and tests its own edits. Python, AST, Docker." /></a>
 </p>
 
 <img src="./assets/h-shipped.svg?v=12f3a7fd" width="98.5%" alt="~/shipped: finished and public" />
 
 <p>
   <a href="https://aqua-wheat.vercel.app"><img src="./assets/card-aquasentinel.svg?v=91f3f884" width="49%" alt="AquaSentinel: mission control for an underwater inspection robot with telemetry, route planning and AI defect detection. Opens the live demo." /></a>
-  <a href="https://github.com/srinivas-rc0408/archagent"><img src="./assets/card-archagent.svg?v=6f9fa786" width="49%" alt="ArchAgent: a plain-language building brief becomes 3D renders and an itemised INR cost estimate in under 60 seconds. React, TypeScript, Gemini." /></a>
-  <a href="https://github.com/srinivas-rc0408/health-risk-mlops"><img src="./assets/card-mlops.svg?v=f9f4a46a" width="49%" alt="health-risk-mlops: a health-risk model served by FastAPI, containerised with Docker, tracked in MLflow, tested by GitHub Actions." /></a>
+  <a href="https://github.com/srinivas-rc0408/archagent"><img src="./assets/card-archagent.svg?v=3a00737d" width="49%" alt="ArchAgent: a plain-language building brief becomes 3D renders and an itemised INR cost estimate in rupees. React, TypeScript, Gemini." /></a>
+  <a href="https://github.com/srinivas-rc0408/health-risk-mlops"><img src="./assets/card-mlops.svg?v=10290a83" width="49%" alt="health-risk-mlops: coursework. Five models trained on synthetic data, served by FastAPI with MLflow logging." /></a>
   <img src="./assets/card-debugext.svg?v=c169c093" width="49%" alt="Debug.ext: Chrome extension that catches runtime errors, ranks them P0 to P3, and drafts the fix. FastAPI and Streamlit." />
 </p>
 
