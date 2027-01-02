@@ -432,8 +432,8 @@ EXPERIENCE = [
     dict(role="Team Alpha", org="Smart India Hackathon 2026", when="2026", where="PS SIH26117", live=False,
          line="AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU.",
          tags=["LangGraph", "FAISS", "Qwen2.5-7B"]),
-    dict(role="Ran media", org="Yantra IoT Club, REVA", when="2024 - 2025", where="Bengaluru", live=False,
-         line="Runs media for the university's IoT club.", tags=[]),
+    dict(role="Head of Media", org="Yantra IoT Club, REVA", when="2024 - 2025", where="Bengaluru", live=False,
+         line="Ran media for the university's IoT club.", tags=[]),
 ]
 
 def experience():
@@ -560,7 +560,7 @@ CARDS = {
         tags=["LangGraph", "Ollama", "FAISS", "Docker"], art=art_aegis,
         alt="AEGIS: air-gapped agentic AI workbench for Mangalore Refinery, Smart India Hackathon 2026. Runs a 7B model on a 4 GB laptop GPU. LangGraph, Ollama, FAISS, Docker."),
     "card-migration.svg": dict(stat="building / REVA CAIML", live=True, title="Migration Agent",
-        desc=["An LLM agent that upgrades whole", "codebases across breaking version", "changes, then tests its own edits."],
+        desc=["An LLM agent that moves Python", "code across a breaking API change,", "then tests its own edits."],
         tags=["Python", "AST", "LLM agents", "Docker"], art=art_migrate,
         alt="Codebase migration agent: an LLM agent that upgrades Python code across a breaking API change and tests its own edits. Python, AST, Docker."),
     "card-aquasentinel.svg": dict(stat="shipped / live demo", live=False, title="AquaSentinel",

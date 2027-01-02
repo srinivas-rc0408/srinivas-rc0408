@@ -4,13 +4,13 @@
 
 <img src="./assets/h-experience.svg?v=f11bde8b" width="98.5%" alt="~/experience: where I work" />
 
-<img src="./assets/experience.svg?v=8ed49140" width="98.5%" alt="Experience. AI Engineer Intern, IIT Ropar (Aug - Nov 2026, remote): Ajrasakha, a multilingual farm assistant. Documented two frontend issues there. Major project (team), REVA Center for AI &amp; ML (2026, Bengaluru): Building an LLM agent that migrates Python code across a breaking API change. Team Alpha, Smart India Hackathon 2026 (2026, PS SIH26117): AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU. Ran media, Yantra IoT Club, REVA (2024 - 2025, Bengaluru): Runs media for the university's IoT club." />
+<img src="./assets/experience.svg?v=f5277e3f" width="98.5%" alt="Experience. AI Engineer Intern, IIT Ropar (Aug - Nov 2026, remote): Ajrasakha, a multilingual farm assistant. Documented two frontend issues there. Major project (team), REVA Center for AI &amp; ML (2026, Bengaluru): Building an LLM agent that migrates Python code across a breaking API change. Team Alpha, Smart India Hackathon 2026 (2026, PS SIH26117): AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU. Head of Media, Yantra IoT Club, REVA (2024 - 2025, Bengaluru): Ran media for the university's IoT club." />
 
 <img src="./assets/h-now.svg?v=7b6b4410" width="98.5%" alt="~/now: in progress" />
 
 <p>
   <a href="https://github.com/srinivas-rc0408/aegis"><img src="./assets/card-aegis.svg?v=16b471e9" width="49%" alt="AEGIS: air-gapped agentic AI workbench for Mangalore Refinery, Smart India Hackathon 2026. Runs a 7B model on a 4 GB laptop GPU. LangGraph, Ollama, FAISS, Docker." /></a>
-  <a href="https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent"><img src="./assets/card-migration.svg?v=24fbbd46" width="49%" alt="Codebase migration agent: an LLM agent that upgrades Python code across a breaking API change and tests its own edits. Python, AST, Docker." /></a>
+  <a href="https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent"><img src="./assets/card-migration.svg?v=1807ea5e" width="49%" alt="Codebase migration agent: an LLM agent that upgrades Python code across a breaking API change and tests its own edits. Python, AST, Docker." /></a>
 </p>
 
 <p>
