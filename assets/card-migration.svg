@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="262" viewBox="0 0 470 262" role="img" aria-labelledby="t d"><title id="t">Migration Agent</title><desc id="d">Codebase migration agent: an LLM agent that upgrades whole codebases across breaking version changes and tests its own edits. Python, AST, Docker.</desc><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="262" viewBox="0 0 470 262" role="img" aria-labelledby="t d"><title id="t">Migration Agent</title><desc id="d">Codebase migration agent: an LLM agent that upgrades Python code across a breaking API change and tests its own edits. Python, AST, Docker.</desc><style>
 text{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono','DejaVu Sans Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#F0F3F6}
 .f2{fill:#9198A1} .f3{fill:#656C76} .b{font-weight:700}
 @keyframes show{from{opacity:0}to{opacity:1}}

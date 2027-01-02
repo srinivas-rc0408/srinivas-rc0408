@@ -1,20 +1,20 @@
 <!-- You opened the source. Respect. Every image here is hand-built SVG from assets/build.py. Say hi: srinivasrc0408@gmail.com -->
 
-<a href="https://srinivas-rc.is-a.dev"><img src="./assets/hero.svg?v=30e559c6" width="98.5%" alt="Terminal running fastfetch. S10 drawn in contribution squares. Srinivas R C. Previously AI engineer intern at IIT Ropar (Aug - Nov 2026), working on Ajrasakha. Building AEGIS for SIH 2026 and a codebase migration agent at REVA CAIML. B.Tech AI and ML, REVA University 2027. Open to 2027 AI/ML roles. Click to open the portfolio at srinivas-rc.is-a.dev." /></a>
+<a href="https://srinivas-rc.is-a.dev"><img src="./assets/hero.svg?v=1113f82a" width="98.5%" alt="Terminal running fastfetch. S10 drawn in contribution squares. Srinivas R C. Previously AI engineer intern at IIT Ropar (Aug - Nov 2026), working on Ajrasakha. Built AEGIS for SIH 2026, and building a codebase migration agent at REVA CAIML. B.Tech AI and ML, REVA University 2027. Open to 2027 AI/ML roles. Click to open the portfolio at srinivas-rc.is-a.dev." /></a>
 
 <img src="./assets/h-experience.svg?v=f11bde8b" width="98.5%" alt="~/experience: where I work" />
 
-<img src="./assets/experience.svg?v=fa865678" width="98.5%" alt="Experience. AI Engineer Intern, IIT Ropar (Aug - Nov 2026, remote): Ajrasakha, a multilingual farm assistant. Documented two frontend issues there. Major project (team), REVA Center for AI &amp; ML (2026, Bengaluru): Building an LLM agent that migrates whole codebases across breaking version changes. Team Alpha, Smart India Hackathon 2026 (2026, PS SIH26117): AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU. Head of Media, Yantra IoT Club, REVA (core member, Bengaluru): Runs media for the university's IoT club." />
+<img src="./assets/experience.svg?v=8ed49140" width="98.5%" alt="Experience. AI Engineer Intern, IIT Ropar (Aug - Nov 2026, remote): Ajrasakha, a multilingual farm assistant. Documented two frontend issues there. Major project (team), REVA Center for AI &amp; ML (2026, Bengaluru): Building an LLM agent that migrates Python code across a breaking API change. Team Alpha, Smart India Hackathon 2026 (2026, PS SIH26117): AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU. Ran media, Yantra IoT Club, REVA (2024 - 2025, Bengaluru): Runs media for the university's IoT club." />
 
 <img src="./assets/h-now.svg?v=7b6b4410" width="98.5%" alt="~/now: in progress" />
 
 <p>
-  <a href="https://github.com/srinivas-rc0408/aegis"><img src="./assets/card-aegis.svg?v=c76b189b" width="49%" alt="AEGIS: air-gapped agentic AI workbench for Mangalore Refinery, Smart India Hackathon 2026. Runs a 7B model on a 4 GB laptop GPU. LangGraph, Ollama, FAISS, Docker." /></a>
-  <a href="https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent"><img src="./assets/card-migration.svg?v=28bc08d7" width="49%" alt="Codebase migration agent: an LLM agent that upgrades whole codebases across breaking version changes and tests its own edits. Python, AST, Docker." /></a>
+  <a href="https://github.com/srinivas-rc0408/aegis"><img src="./assets/card-aegis.svg?v=16b471e9" width="49%" alt="AEGIS: air-gapped agentic AI workbench for Mangalore Refinery, Smart India Hackathon 2026. Runs a 7B model on a 4 GB laptop GPU. LangGraph, Ollama, FAISS, Docker." /></a>
+  <a href="https://github.com/srinivas-rc0408/Code-Base-Version-Migration-and-Refactoring-agent"><img src="./assets/card-migration.svg?v=24fbbd46" width="49%" alt="Codebase migration agent: an LLM agent that upgrades Python code across a breaking API change and tests its own edits. Python, AST, Docker." /></a>
 </p>
 
 <p>
-  <a href="https://srinivas-rc.is-a.dev/projects/comb-llm"><img src="./assets/card-combllm.svg?v=740e9f6c" width="49%" alt="comb-llm: fine-tuned Phi-4-mini to turn plain commands into JSON actions, then tested it against the base model. A JSON schema took the base model from 26 of 41 to 36 of 41; the fine-tune added one more. Opens the case study." /></a>
+  <a href="https://srinivas-rc.is-a.dev/projects/comb-llm"><img src="./assets/card-combllm.svg?v=4d02ea2e" width="49%" alt="comb-llm: fine-tuned Phi-4-mini to turn plain commands into JSON actions, then tested it against the base model. A JSON schema took the base model from 26 of 41 to 36 of 41; the fine-tune added one more. Opens the case study." /></a>
   <img src="./assets/card-ajrasakha.svg?v=0e4e3d96" width="49%" alt="Ajrasakha, AI engineer internship at IIT Ropar (Aug - Nov 2026, finished): a multilingual assistant for farmers. Questions by text or voice in their own language. Expert-verified golden dataset first, then package-of-practices guidelines, then a general LLM only as a fallback. React, TypeScript, Express, MongoDB Atlas vector search, Sarvam AI, Ollama." />
 </p>
 

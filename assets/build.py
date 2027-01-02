@@ -150,9 +150,9 @@ def hero():
              f'<text x="{gx}" y="{ly+100}" font-size="13" class="f3">github.com/srinivas-rc0408</text></g>')
 
     RX, KW = 400, 10 * CW
-    who = [("Previously", "AI engineer intern, IIT Ropar (Aug - Nov 2026)"),
+    who = [("Past", "AI engineer intern, IIT Ropar (Aug - Nov 2026)"),
            ("Project", "Ajrasakha, multilingual farm assistant"),
-           ("Building", "AEGIS, air-gapped AI workbench (SIH '26)"),
+           ("Built", "AEGIS, air-gapped AI workbench (SIH '26)"),
            ("Agent", "Codebase migration agent, REVA CAIML"),
            ("Degree", "B.Tech AI &amp; ML, REVA University '27")]
     rig = [("Focus", "RAG, LLM agents, offline inference"),
@@ -160,7 +160,7 @@ def hero():
            ("Models", "Qwen2.5, DeepSeek-R1, moondream2 (Ollama)"),
            ("Certs", "NPTEL Deep Learning, IIT Ropar"),
            ("Learning", "NPTEL AI Foundations, IIT Delhi"),
-           ("Lead", "Head of Media, Yantra IoT Club"),
+           ("Lead", "Ran media, Yantra IoT Club (2024 - 2025)"),
            ("Env", "Arch Linux, niri, fish + bash")]
     t0, st = 1.18, 0.07
     n = [0]
@@ -245,7 +245,7 @@ def hero():
 @media (prefers-reduced-motion:reduce){{.cur1,.ptr{{display:none}}}}
 """
     alt = ("Terminal running fastfetch. S10 drawn in contribution squares. Srinivas R C. Previously AI engineer intern at IIT Ropar (Aug - Nov 2026), "
-           "working on Ajrasakha. Building AEGIS for SIH 2026 and a codebase migration agent at REVA CAIML. "
+           "working on Ajrasakha. Built AEGIS for SIH 2026, and building a codebase migration agent at REVA CAIML. "
            "B.Tech AI and ML, REVA University 2027. Open to 2027 AI/ML roles. Click to open the portfolio at srinivas-rc.is-a.dev.")
     write("hero.svg", svg(Wd, H, "srinivas@s10 fastfetch", alt, css, "".join(b)))
     return alt
@@ -289,7 +289,7 @@ def card(fname, stat, live, title, desc, tags, artfn, alt, Wd=470, H=262, maxc=3
 
 AX, AY = 470 - 24 - 78, 116
 
-def art_aegis():
+def art_aegis(model_label: str = "7B"):
     cx, cy = AX, AY
     p = [f'<rect class="mar" x="{cx-66}" y="{cy-66}" width="132" height="132" rx="10" fill="none" stroke="{T.d1}" stroke-dasharray="4 4"/>',
          f'<circle cx="{cx}" cy="{cy}" r="40" fill="none" stroke="{T.d2}"/>']
@@ -298,7 +298,7 @@ def art_aegis():
         x, y = cx + 40 * math.cos(a), cy + 40 * math.sin(a)
         p.append(f'<circle class="nd" cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{T.solid}" stroke="{T.fg}" stroke-width="1.5" style="animation-delay:{i}s"/>')
     p.append(f'<g class="orb" style="transform-origin:{cx}px {cy}px"><circle cx="{cx}" cy="{cy-40}" r="3" fill="{T.fg}"/></g>')
-    p.append(f'<text x="{cx}" y="{cy+4}" font-size="10" class="f3" text-anchor="middle">7B</text>')
+    p.append(f'<text x="{cx}" y="{cy+4}" font-size="10" class="f3" text-anchor="middle">{model_label}</text>')
     for i, (sx, sy, ex) in enumerate([(cx+110, cy-30, cx+70), (cx+110, cy+22, cx+70), (cx-110, cy+40, cx-70)]):
         p.append(f'<circle class="pk" cx="{sx}" cy="{sy}" r="2.5" fill="{T.fg2}" style="--dx:{ex-sx}px;animation-delay:{i*0.9:.1f}s"/>')
     css = f"""
@@ -427,12 +427,12 @@ EXPERIENCE = [
          line="Ajrasakha, a multilingual farm assistant. Documented two frontend issues there.",
          tags=["React", "TypeScript", "TanStack Query", "Framer Motion"]),
     dict(role="Major project (team)", org="REVA Center for AI & ML", when="2026", where="Bengaluru", live=True,
-         line="Building an LLM agent that migrates whole codebases across breaking version changes.",
+         line="Building an LLM agent that migrates Python code across a breaking API change.",
          tags=["LLM agents", "AST", "Docker"]),
     dict(role="Team Alpha", org="Smart India Hackathon 2026", when="2026", where="PS SIH26117", live=False,
          line="AEGIS: an air-gapped agentic AI workbench for Mangalore Refinery, running on a 4 GB GPU.",
          tags=["LangGraph", "FAISS", "Qwen2.5-7B"]),
-    dict(role="Head of Media", org="Yantra IoT Club, REVA", when="core member", where="Bengaluru", live=False,
+    dict(role="Ran media", org="Yantra IoT Club, REVA", when="2024 - 2025", where="Bengaluru", live=False,
          line="Runs media for the university's IoT club.", tags=[]),
 ]
 
@@ -553,16 +553,16 @@ CARDS = {
         alt="Ajrasakha, AI engineer internship at IIT Ropar (Aug - Nov 2026, finished): a multilingual assistant for farmers. Questions by text or voice in their own language. Expert-verified golden dataset first, then package-of-practices guidelines, then a general LLM only as a fallback. React, TypeScript, Express, MongoDB Atlas vector search, Sarvam AI, Ollama."),
     "card-combllm.svg": dict(stat="measured / case study", live=True, title="comb-llm",
         desc=["Fine-tuned Phi-4-mini for JSON", "actions, then tested it. A schema", "took the base 26/41 to 36/41;", "the fine-tune added one more."],
-        tags=["QLoRA", "Unsloth", "Phi-4-mini", "Ollama"], art=art_aegis,
+        tags=["QLoRA", "Unsloth", "Phi-4-mini", "Ollama"], art=lambda *a, **k: art_aegis(*a, **{**k, "model_label": "3.8B"}),
         alt="comb-llm: fine-tuned Phi-4-mini to turn plain commands into JSON actions, then tested it against the base model. A JSON schema took the base model from 26 of 41 to 36 of 41; the fine-tune added one more. Opens the case study."),
-    "card-aegis.svg": dict(stat="building / SIH 2026", live=True, title="AEGIS",
+    "card-aegis.svg": dict(stat="built / SIH 2026", live=True, title="AEGIS",
         desc=["Air-gapped agentic AI workbench", "for Mangalore Refinery. Runs a", "7B model on a 4 GB laptop GPU."],
         tags=["LangGraph", "Ollama", "FAISS", "Docker"], art=art_aegis,
         alt="AEGIS: air-gapped agentic AI workbench for Mangalore Refinery, Smart India Hackathon 2026. Runs a 7B model on a 4 GB laptop GPU. LangGraph, Ollama, FAISS, Docker."),
     "card-migration.svg": dict(stat="building / REVA CAIML", live=True, title="Migration Agent",
         desc=["An LLM agent that upgrades whole", "codebases across breaking version", "changes, then tests its own edits."],
         tags=["Python", "AST", "LLM agents", "Docker"], art=art_migrate,
-        alt="Codebase migration agent: an LLM agent that upgrades whole codebases across breaking version changes and tests its own edits. Python, AST, Docker."),
+        alt="Codebase migration agent: an LLM agent that upgrades Python code across a breaking API change and tests its own edits. Python, AST, Docker."),
     "card-aquasentinel.svg": dict(stat="shipped / live demo", live=False, title="AquaSentinel",
         desc=["Mission control for an underwater", "inspection robot: telemetry, route", "planning, AI defect detection."],
         tags=["React 19", "TypeScript", "Express", "Postgres"], art=art_sonar,
